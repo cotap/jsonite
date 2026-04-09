@@ -10,8 +10,6 @@ Gem::Specification.new do |s|
 
   s.files       = Dir['lib/**/*']
 
-  s.has_rdoc    = false
-
   s.authors     = ['Stephen Celis', 'Evan Owen']
   s.email       = %w[stephen@stephencelis.com kainosnoema@gmail.com]
   s.homepage    = 'https://github.com/barrelage/jsonite'
